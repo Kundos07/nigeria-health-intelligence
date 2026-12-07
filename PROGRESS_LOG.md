@@ -3,25 +3,40 @@
 ## Day 1 — 2026-12-07
 
 ### Objective
-Frame the Nigeria Health Intelligence Project and set up its initial workspace.
+Frame the Nigeria Health Intelligence Project and create an evidence-backed project workspace.
 
 ### Completed
 - Checked that VS Code opens.
 - Confirmed Git and Python are available.
-- Confirmed GitHub sign-in and checked the Git commit name and email settings.
-- Created the local project folder.
-- Created and saved `README.md`, `.gitignore`, `PROJECT_CHARTER.md`, `RESEARCH_QUESTIONS.md`, and `DATA_DICTIONARY.md`.
-- Defined project scope, safety boundaries, and initial research questions.
+- Confirmed GitHub sign-in and checked the configured Git commit name and email.
+- Created the local project folder and initial repository structure.
+- Created the private GitHub repository and uploaded the project.
+- Wrote the README, project charter, research questions, data dictionary, and safety documentation.
+- Added three authoritative sources to `research/source_log.csv`.
+- Checked the cancer and hepatitis claims against their original sources.
+- Corrected the WHO source title and publication year in the source log.
+- Created a cancer baseline evidence note and checked its figures and methods against the IARC fact sheet.
+- Documented that a single baseline year does not establish a trend.
 
 ### Not yet completed
-- GitHub repository creation or connection.
-- Remaining folders and files.
-- Source log and source verification.
-- Evidence summary and reflection.
-- No trend analysis, dataset, or application prototype yet.
+- No trend analysis or structured dataset.
+- No application prototype.
+- Fewer than 15 sources have been reviewed.
+- Uterine fibroids still need a source review.
 
 ### Blockers
-- None identified so far.
+- Need comparable multi-year data for trend analysis.
+- Need more high-quality sources and a fibroid evidence review.
 
 ### Next step
-Create the research folders and start the evidence log with authoritative sources.
+Continue the evidence review, then build a small structured dataset and assess data quality.
+
+### Reflection
+Add your own answers after thinking about today:
+
+1. What did I understand better today?
+2. What was difficult?
+3. Which AI-generated output did I verify or correct?
+4. What assumption did I avoid making?
+5. What do I need to learn next?
+6. What evidence shows that Day 1 is complete?
