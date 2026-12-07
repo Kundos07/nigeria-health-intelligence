@@ -14,3 +14,5 @@ Day 1 of 45 — project framing and evidence setup.
 - Do not infer trends from a single year.
 - Use aggregate or synthetic data only.
 - Attach limitations to important claims.
+# nigeria-health-intelligence
+Evidence-backed research on health burden, data quality, and safe information tools in Nigeria.
