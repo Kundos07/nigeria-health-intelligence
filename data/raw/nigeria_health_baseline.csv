@@ -1,0 +1,11 @@
+record_id,country,condition,measure,value,unit,sex,age_group,year,age_standardised,estimate_status,source_id,claim,limitations
+R001,Nigeria,Cancer,incidence,152261,cases,both,all ages,2024,false,estimated,S001,"Estimated number of new cancer cases in Nigeria in 2024","Baseline estimate; does not prove a historical increase"
+R002,Nigeria,Cancer,mortality,90795,deaths,both,all ages,2024,false,estimated,S001,"Estimated number of cancer deaths in Nigeria in 2024","Baseline estimate; national death registration limitations"
+R003,Nigeria,Cancer,prevalence,292934,5-year prevalent cases,both,all ages,2024,false,estimated,S001,"Estimated five-year prevalent cancer cases in Nigeria in 2024","Prevalence is not incidence"
+R004,Nigeria,Cancer,incidence,113.7,per 100000,both,all ages,2024,true,estimated,S001,"All-sex age-standardised cancer incidence rate","Age-standardised rate is not a raw case count"
+R005,Nigeria,Cancer,mortality,71.3,per 100000,both,all ages,2024,true,estimated,S001,"All-sex age-standardised cancer mortality rate","Age-standardised rate is not a raw death count"
+R006,Nigeria,Hepatitis B,prevalence,8.1,percent,both,not specified,2024,false,survey-based,S002,"National hepatitis B prevalence cited in NDHS 2024","Survey estimate; do not confuse with the combined HBV and HCV estimate"
+R007,Nigeria,Hepatitis B,awareness,53,percent,both,15-49 years,2024,false,survey-based,S002,"Percentage who had heard of hepatitis B","Awareness does not equal testing or infection status"
+R008,Nigeria,Hepatitis B,testing,13,percent,both,15-49 years,2024,false,survey-based,S002,"Percentage tested for hepatitis B in the previous 12 months","Testing coverage is not prevalence"
+R009,Nigeria,Noncommunicable diseases,mortality,467800,deaths,both,all ages,2021,false,estimated,S003,"Estimated NCD deaths in Nigeria","WHO notes important mortality-data limitations"
+R010,Nigeria,Noncommunicable diseases,premature mortality,18,percent,both,30-70 years,2021,false,estimated,S003,"Estimated probability of premature NCD mortality","Modelled estimate; definition and age range must be preserved"

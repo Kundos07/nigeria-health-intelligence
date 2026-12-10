@@ -40,3 +40,25 @@ Add your own answers after thinking about today:
 4. What assumption did I avoid making?
 5. What do I need to learn next?
 6. What evidence shows that Day 1 is complete?
+
+## Day 2 — 2026-12-10
+
+### Objective
+Convert verified health evidence into a structured dataset and validate it with Python.
+
+### Completed
+- Created a 10-record Nigeria health baseline dataset.
+- Preserved source IDs, years, units, and limitations.
+- Added a CSV validation script and a summary script.
+- Ran both scripts successfully.
+- Recorded that this baseline does not establish historical trends.
+
+### Key learning
+Counts, rates, percentages, and prevalence must be stored as distinct measures.
+
+### Blockers
+- Need comparable multi-year data.
+- Need a separate evidence review for uterine fibroids.
+
+### Next step
+Review data quality, then look for comparable historical data.

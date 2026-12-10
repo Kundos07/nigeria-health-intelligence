@@ -16,3 +16,10 @@ Day 1 of 45 — project framing and evidence setup.
 - Attach limitations to important claims.
 # nigeria-health-intelligence
 Evidence-backed research on health burden, data quality, and safe information tools in Nigeria.
+
+## Progress
+
+- Day 1: project charter and evidence log created
+- Day 2: baseline dataset created and validated
+- Current blocker: need comparable multi-year data
+- Next milestone: data-quality review and historical comparison
