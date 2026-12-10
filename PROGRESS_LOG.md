@@ -62,3 +62,25 @@ Counts, rates, percentages, and prevalence must be stored as distinct measures.
 
 ### Next step
 Review data quality, then look for comparable historical data.
+
+## Day 4 — 2026-12-10
+
+### Objective
+Improve data checks, error handling, and repeatable reporting.
+
+### Completed
+- Strengthened the dataset validator.
+- Tested that it catches an invalid unit.
+- Checked the app’s missing-file message.
+- Generated and inspected the evidence report.
+- Documented health-data quality limitations.
+
+### Key learning
+A script can check data structure, but people still need to verify what the source means.
+
+### Blockers
+- The dataset is too small for trend analysis.
+- Comparable multi-year data and a fibroid evidence review are still needed.
+
+### Next step
+Begin a carefully defined comparison using data that can be compared fairly.

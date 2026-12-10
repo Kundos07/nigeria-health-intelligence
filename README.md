@@ -23,3 +23,8 @@ Evidence-backed research on health burden, data quality, and safe information to
 - Day 2: baseline dataset created and validated
 - Current blocker: need comparable multi-year data
 - Next milestone: data-quality review and historical comparison
+## Day 4 milestone
+
+Improved the Health Evidence Explorer with stronger data checks, clear missing-file messages, and a report that can be regenerated from the dataset.
+
+The project shows sources and limitations and remains for research and public-health education.
